@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Info Kings — Blog</title>
+<link rel="icon" type="image/png" href="assets/img/e5a0efb2c6f8b90986d211801c485d0d.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<div data-ik-root="" data-dc-root="" style="width: 100%; min-height: 100vh; display: flex; flex-direction: column; background: #F3F4F7; font-family: 'Archivo', 'Helvetica Neue', Helvetica, sans-serif; color: #14153D;">
+
+<!-- Cabeçalho -->
+<header style="display: flex; align-items: center; justify-content: space-between; height: 88px; padding: 0 80px; background: #14153D; border-bottom: 1px solid #2A2C5C;">
+<a href="index.html" aria-label="Info Kings, página inicial" style="display: flex; align-items: center; text-decoration: none;">
+<img src="assets/img/e5a0efb2c6f8b90986d211801c485d0d.png" alt="InfoKings" style="height: 60px; width: auto; display: block;">
+</a>
+<nav aria-label="Principal" style="display: flex; align-items: center; gap: 28px;">
+<a href="controle-de-acesso.html" style="color: #D6D7E6; text-decoration: none; font-size: 15px; font-weight: 500; padding: 8px 0; border-bottom: 2px solid transparent;">Controle de Acesso</a>
+<a href="controle-de-ponto.html" style="color: #D6D7E6; text-decoration: none; font-size: 15px; font-weight: 500; padding: 8px 0; border-bottom: 2px solid transparent;">Controle de Ponto</a>
+<a href="frequencia-escolar.html" style="color: #D6D7E6; text-decoration: none; font-size: 15px; font-weight: 500; padding: 8px 0; border-bottom: 2px solid transparent;">Frequência Escolar</a>
+<a href="catracas.html" style="color: #D6D7E6; text-decoration: none; font-size: 15px; font-weight: 500; padding: 8px 0; border-bottom: 2px solid transparent;">Catracas</a>
+<a href="blog.html" aria-current="page" style="color: #FFFFFF; text-decoration: none; font-size: 15px; font-weight: 700; padding: 8px 0; border-bottom: 2px solid #EF843F;">Blog</a>
+<a href="contato.html" style="color: #D6D7E6; text-decoration: none; font-size: 15px; font-weight: 500; padding: 8px 0; border-bottom: 2px solid transparent;">Contato</a>
+<a href="https://cliente.ikponto.com.br/" target="_blank" rel="noopener" aria-label="Ponto Web: acessar o sistema IKPONTO (abre em nova aba)" style="display: flex; align-items: center; gap: 8px; height: 40px; padding: 0 16px; color: #FFFFFF; text-decoration: none; font-size: 15px; font-weight: 700; border: 1.5px solid #EF843F; border-radius: 6px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.5" stroke="#EF843F" stroke-width="2"></circle><path d="M12 7.5 V12 L15 14" stroke="#EF843F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Ponto Web</a>
+</nav>
+<a href="https://wa.me/552122214155" style="display: flex; align-items: center; gap: 10px; height: 48px; padding: 0 22px; background: #EF843F; color: #14153D; text-decoration: none; font-size: 15px; font-weight: 700; border-radius: 6px;">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 20 L5.3 16.1 A8 8 0 1 1 8.2 18.8 Z" stroke="#14153D" stroke-width="2" stroke-linejoin="round"></path><path d="M9.5 9.5 C9.5 12 12 14.5 14.5 14.5" stroke="#14153D" stroke-width="2" stroke-linecap="round"></path></svg>
+Falar no WhatsApp
+</a>
+</header>
+
+<!-- Topo da página -->
+<section style="display: flex; flex-direction: column; gap: 24px; padding: 72px 80px 80px; background: #14153D;">
+<nav aria-label="Você está em" style="display: flex; gap: 10px; font-size: 14px; color: #A9ABC8;"><a href="index.html" style="color: #A9ABC8; text-decoration: none;">Início</a><span aria-hidden="true">/</span><span style="color: #FFFFFF;">Blog</span></nav>
+<h1 style="margin: 0; font-size: 56px; line-height: 1.06; font-weight: 800; font-stretch: 115%; letter-spacing: -0.025em; color: #FFFFFF;">Blog InfoKings</h1>
+<p style="margin: 0; font-size: 20px; line-height: 1.55; color: #C9CADC; max-width: 780px;">Guias práticos sobre controle de ponto, controle de acesso, escolas e eventos, e o que a lei exige em cada caso.</p>
+<div role="group" aria-label="Filtrar por assunto" style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 8px;">
+<button type="button" data-cat="todos" data-on-click="{{fpick.todos}}" aria-pressed="{{fon.todos}}" aria-controls="lista-artigos" style="display: flex; align-items: center; gap: 8px; height: 48px; padding: 0 22px; font-family: inherit; font-size: 16px; font-weight: 700; cursor: pointer; border-radius: 24px; background: {{fbg.todos}}; color: {{ffg.todos}}; border: 1.5px solid {{fbd.todos}};">Todos<span style="font-size: 14px; font-weight: 600; opacity: 0.75;">10</span></button>
+<button type="button" data-cat="ponto" data-on-click="{{fpick.ponto}}" aria-pressed="{{fon.ponto}}" aria-controls="lista-artigos" style="display: flex; align-items: center; gap: 8px; height: 48px; padding: 0 22px; font-family: inherit; font-size: 16px; font-weight: 700; cursor: pointer; border-radius: 24px; background: {{fbg.ponto}}; color: {{ffg.ponto}}; border: 1.5px solid {{fbd.ponto}};">Controle de Ponto<span style="font-size: 14px; font-weight: 600; opacity: 0.75;">4</span></button>
+<button type="button" data-cat="acesso" data-on-click="{{fpick.acesso}}" aria-pressed="{{fon.acesso}}" aria-controls="lista-artigos" style="display: flex; align-items: center; gap: 8px; height: 48px; padding: 0 22px; font-family: inherit; font-size: 16px; font-weight: 700; cursor: pointer; border-radius: 24px; background: {{fbg.acesso}}; color: {{ffg.acesso}}; border: 1.5px solid {{fbd.acesso}};">Controle de Acesso<span style="font-size: 14px; font-weight: 600; opacity: 0.75;">3</span></button>
+<button type="button" data-cat="escolar" data-on-click="{{fpick.escolar}}" aria-pressed="{{fon.escolar}}" aria-controls="lista-artigos" style="display: flex; align-items: center; gap: 8px; height: 48px; padding: 0 22px; font-family: inherit; font-size: 16px; font-weight: 700; cursor: pointer; border-radius: 24px; background: {{fbg.escolar}}; color: {{ffg.escolar}}; border: 1.5px solid {{fbd.escolar}};">Frequência Escolar<span style="font-size: 14px; font-weight: 600; opacity: 0.75;">1</span></button>
+<button type="button" data-cat="eventos" data-on-click="{{fpick.eventos}}" aria-pressed="{{fon.eventos}}" aria-controls="lista-artigos" style="display: flex; align-items: center; gap: 8px; height: 48px; padding: 0 22px; font-family: inherit; font-size: 16px; font-weight: 700; cursor: pointer; border-radius: 24px; background: {{fbg.eventos}}; color: {{ffg.eventos}}; border: 1.5px solid {{fbd.eventos}};">Credenciamento e Eventos<span style="font-size: 14px; font-weight: 600; opacity: 0.75;">1</span></button>
+<button type="button" data-cat="lgpd" data-on-click="{{fpick.lgpd}}" aria-pressed="{{fon.lgpd}}" aria-controls="lista-artigos" style="display: flex; align-items: center; gap: 8px; height: 48px; padding: 0 22px; font-family: inherit; font-size: 16px; font-weight: 700; cursor: pointer; border-radius: 24px; background: {{fbg.lgpd}}; color: {{ffg.lgpd}}; border: 1.5px solid {{fbd.lgpd}};">Legislação e LGPD<span style="font-size: 14px; font-weight: 600; opacity: 0.75;">1</span></button>
+</div>
+</section>
+
+<!-- Artigos -->
+<section id="lista-artigos" style="padding: 88px 80px 112px; background: #F3F4F7;">
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px;">
+<sc-if value="{{show.p0}}"><article data-postcat="acesso" style="display: flex; flex-direction: column; height: 100%; background: #FFFFFF; border-radius: 12px; overflow: hidden;">
+<a href="blog/blog-controle-de-acesso-em-condominios.html" tabindex="-1" aria-hidden="true" style="display: block; height: 220px; background: #FFFFFF; border-bottom: 1px solid #E4E6EE;"><img src="assets/img/f46955b48cc772cbe8f65e90e6450196.jpg" alt="" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: center 20%; display: block;"></a>
+<div style="display: flex; flex-direction: column; gap: 12px; padding: 24px 26px 26px; flex-grow: 1;">
+<p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #B85A1C;">Controle de Acesso</p>
+<h2 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 800; font-stretch: 105%;"><a href="blog/blog-controle-de-acesso-em-condominios.html" style="color: #14153D; text-decoration: none;">Controle de acesso em condomínios: guia completo</a></h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A4C6B;">Guia completo de controle de acesso em condomínios: portaria presencial, remota ou autônoma, entrada social, garagem, visitantes, encomendas, elevador, LGPD, custos e o passo a passo da implantação, por quem instala.</p>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: auto; padding-top: 14px; border-top: 1px solid #E4E6EE;">
+<span style="font-size: 14px; color: #6A6C88;"><time datetime="2026-11-12">12 nov 2026</time> · 15 min de leitura</span>
+<a href="blog/blog-controle-de-acesso-em-condominios.html" style="display: flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 700; color: #B85A1C; text-decoration: none;">Ler artigo<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12 H19 M13 6 L19 12 L13 18" stroke="#B85A1C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0);">: Controle de acesso em condomínios: guia completo</span></a>
+</div>
+</div>
+</article></sc-if>
+<sc-if value="{{show.p1}}"><article data-postcat="acesso" style="display: flex; flex-direction: column; height: 100%; background: #FFFFFF; border-radius: 12px; overflow: hidden;">
+<a href="blog/blog-controle-de-refeitorio.html" tabindex="-1" aria-hidden="true" style="display: block; height: 220px; background: #FFFFFF; border-bottom: 1px solid #E4E6EE;"><img src="assets/img/277944b3958f4bc1df2664cf6f4fd93c.jpg" alt="" loading="lazy" style="width: 100%; height: 100%; object-fit: contain; padding: 20px; box-sizing: border-box; display: block;"></a>
+<div style="display: flex; flex-direction: column; gap: 12px; padding: 24px 26px 26px; flex-grow: 1;">
+<p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #B85A1C;">Controle de Acesso</p>
+<h2 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 800; font-stretch: 105%;"><a href="blog/blog-controle-de-refeitorio.html" style="color: #14153D; text-decoration: none;">Controle de refeitório: como saber quantas refeições cada colaborador consome</a></h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A4C6B;">Como controlar o refeitório da empresa por colaborador: faixas de horário por refeição, limites, visitantes e terceiros, relatórios para conferir a fatura do fornecedor e desconto em folha.</p>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: auto; padding-top: 14px; border-top: 1px solid #E4E6EE;">
+<span style="font-size: 14px; color: #6A6C88;"><time datetime="2026-11-12">12 nov 2026</time> · 7 min de leitura</span>
+<a href="blog/blog-controle-de-refeitorio.html" style="display: flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 700; color: #B85A1C; text-decoration: none;">Ler artigo<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12 H19 M13 6 L19 12 L13 18" stroke="#B85A1C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0);">: Controle de refeitório: como saber quantas refeições cada colaborador consome</span></a>
+</div>
+</div>
+</article></sc-if>
+<sc-if value="{{show.p2}}"><article data-postcat="eventos" style="display: flex; flex-direction: column; height: 100%; background: #FFFFFF; border-radius: 12px; overflow: hidden;">
+<a href="blog/blog-credenciamento-de-eventos.html" tabindex="-1" aria-hidden="true" style="display: block; height: 220px; background: #FFFFFF; border-bottom: 1px solid #E4E6EE;"><img src="assets/img/accaef7df934787f7c42013d534d7064.jpg" alt="" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: center 20%; display: block;"></a>
+<div style="display: flex; flex-direction: column; gap: 12px; padding: 24px 26px 26px; flex-grow: 1;">
+<p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #B85A1C;">Credenciamento e Eventos</p>
+<h2 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 800; font-stretch: 105%;"><a href="blog/blog-credenciamento-de-eventos.html" style="color: #14153D; text-decoration: none;">Credenciamento de eventos: como organizar a entrada sem fila</a></h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A4C6B;">Guia completo de credenciamento de eventos: QR Code, totem de autoatendimento e reconhecimento facial, como dimensionar os pontos de atendimento, controlar salas e áreas VIP, cuidar da LGPD e montar um plano B.</p>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: auto; padding-top: 14px; border-top: 1px solid #E4E6EE;">
+<span style="font-size: 14px; color: #6A6C88;"><time datetime="2026-11-12">12 nov 2026</time> · 10 min de leitura</span>
+<a href="blog/blog-credenciamento-de-eventos.html" style="display: flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 700; color: #B85A1C; text-decoration: none;">Ler artigo<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12 H19 M13 6 L19 12 L13 18" stroke="#B85A1C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0);">: Credenciamento de eventos: como organizar a entrada sem fila</span></a>
+</div>
+</div>
+</article></sc-if>
+<sc-if value="{{show.p3}}"><article data-postcat="ponto" style="display: flex; flex-direction: column; height: 100%; background: #FFFFFF; border-radius: 12px; overflow: hidden;">
+<a href="blog/blog-ponto-pelo-celular.html" tabindex="-1" aria-hidden="true" style="display: block; height: 220px; background: #FFFFFF; border-bottom: 1px solid #E4E6EE;"><img src="assets/img/8c78997cde5435f0bbc07c3317e1380d.jpg" alt="" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: center 20%; display: block;"></a>
+<div style="display: flex; flex-direction: column; gap: 12px; padding: 24px 26px 26px; flex-grow: 1;">
+<p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #B85A1C;">Controle de Ponto</p>
+<h2 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 800; font-stretch: 105%;"><a href="blog/blog-ponto-pelo-celular.html" style="color: #14153D; text-decoration: none;">Ponto pelo celular: como funciona e o que a lei permite</a></h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A4C6B;">Como funciona o ponto pelo celular, o que a Portaria 671 exige para ele ter validade, e como reconhecimento facial, geolocalização e comprovante digital protegem a empresa e o empregado.</p>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: auto; padding-top: 14px; border-top: 1px solid #E4E6EE;">
+<span style="font-size: 14px; color: #6A6C88;"><time datetime="2026-11-12">12 nov 2026</time> · 7 min de leitura</span>
+<a href="blog/blog-ponto-pelo-celular.html" style="display: flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 700; color: #B85A1C; text-decoration: none;">Ler artigo<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12 H19 M13 6 L19 12 L13 18" stroke="#B85A1C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0);">: Ponto pelo celular: como funciona e o que a lei permite</span></a>
+</div>
+</div>
+</article></sc-if>
+<sc-if value="{{show.p4}}"><article data-postcat="ponto" style="display: flex; flex-direction: column; height: 100%; background: #FFFFFF; border-radius: 12px; overflow: hidden;">
+<a href="blog/blog-rep-c-rep-a-rep-p.html" tabindex="-1" aria-hidden="true" style="display: block; height: 220px; background: #FFFFFF; border-bottom: 1px solid #E4E6EE;"><img src="assets/img/f5e2d4d97d5788c9a379fc721c5e6300.jpg" alt="" loading="lazy" style="width: 100%; height: 100%; object-fit: contain; padding: 20px; box-sizing: border-box; display: block;"></a>
+<div style="display: flex; flex-direction: column; gap: 12px; padding: 24px 26px 26px; flex-grow: 1;">
+<p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #B85A1C;">Controle de Ponto</p>
+<h2 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 800; font-stretch: 105%;"><a href="blog/blog-rep-c-rep-a-rep-p.html" style="color: #14153D; text-decoration: none;">REP-C, REP-A ou REP-P: qual registrador de ponto escolher?</a></h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A4C6B;">A diferença entre REP-C, REP-A e REP-P na Portaria 671: relógio certificado pelo Inmetro, sistema alternativo por acordo coletivo ou ponto por programa registrado no INPI. Qual combina com a sua empresa.</p>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: auto; padding-top: 14px; border-top: 1px solid #E4E6EE;">
+<span style="font-size: 14px; color: #6A6C88;"><time datetime="2026-11-12">12 nov 2026</time> · 8 min de leitura</span>
+<a href="blog/blog-rep-c-rep-a-rep-p.html" style="display: flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 700; color: #B85A1C; text-decoration: none;">Ler artigo<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12 H19 M13 6 L19 12 L13 18" stroke="#B85A1C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0);">: REP-C, REP-A ou REP-P: qual registrador de ponto escolher?</span></a>
+</div>
+</div>
+</article></sc-if>
+<sc-if value="{{show.p5}}"><article data-postcat="ponto" style="display: flex; flex-direction: column; height: 100%; background: #FFFFFF; border-radius: 12px; overflow: hidden;">
+<a href="blog/blog-controle-de-ponto-2026.html" tabindex="-1" aria-hidden="true" style="display: block; height: 220px; background: #FFFFFF; border-bottom: 1px solid #E4E6EE;"><img src="assets/img/9e60cfa00dd4030d9c5bac0a4fef28be.jpg" alt="" loading="lazy" style="width: 100%; height: 100%; object-fit: contain; padding: 20px; box-sizing: border-box; display: block;"></a>
+<div style="display: flex; flex-direction: column; gap: 12px; padding: 24px 26px 26px; flex-grow: 1;">
+<p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #B85A1C;">Controle de Ponto</p>
+<h2 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 800; font-stretch: 105%;"><a href="blog/blog-controle-de-ponto-2026.html" style="color: #14153D; text-decoration: none;">Controle de ponto em 2026: o que a lei exige da sua empresa</a></h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A4C6B;">Quem é obrigado a registrar o ponto, as formas permitidas, REP-C, REP-A e REP-P, o que o sistema não pode fazer, os documentos exigidos pela Portaria 671 e o que muda com o fim da escala 6x1.</p>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: auto; padding-top: 14px; border-top: 1px solid #E4E6EE;">
+<span style="font-size: 14px; color: #6A6C88;"><time datetime="2026-11-11">11 nov 2026</time> · 15 min de leitura</span>
+<a href="blog/blog-controle-de-ponto-2026.html" style="display: flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 700; color: #B85A1C; text-decoration: none;">Ler artigo<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12 H19 M13 6 L19 12 L13 18" stroke="#B85A1C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0);">: Controle de ponto em 2026: o que a lei exige da sua empresa</span></a>
+</div>
+</div>
+</article></sc-if>
+<sc-if value="{{show.p6}}"><article data-postcat="acesso" style="display: flex; flex-direction: column; height: 100%; background: #FFFFFF; border-radius: 12px; overflow: hidden;">
+<a href="blog/blog-facial-tag-ou-qrcode-condominio.html" tabindex="-1" aria-hidden="true" style="display: block; height: 220px; background: #FFFFFF; border-bottom: 1px solid #E4E6EE;"><img src="assets/img/b528070299e2e95eb0d374f6e16e731b.jpg" alt="" loading="lazy" style="width: 100%; height: 100%; object-fit: contain; padding: 20px; box-sizing: border-box; display: block;"></a>
+<div style="display: flex; flex-direction: column; gap: 12px; padding: 24px 26px 26px; flex-grow: 1;">
+<p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #B85A1C;">Controle de Acesso</p>
+<h2 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 800; font-stretch: 105%;"><a href="blog/blog-facial-tag-ou-qrcode-condominio.html" style="color: #14153D; text-decoration: none;">Facial, tag ou QR Code: qual usar em cada porta do condomínio?</a></h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A4C6B;">Entrada social, garagem, visitantes, áreas comuns, elevador e entregas: qual tecnologia de controle de acesso usar em cada ponto do condomínio, com prós, contras e cuidados de quem instala.</p>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: auto; padding-top: 14px; border-top: 1px solid #E4E6EE;">
+<span style="font-size: 14px; color: #6A6C88;"><time datetime="2026-11-11">11 nov 2026</time> · 9 min de leitura</span>
+<a href="blog/blog-facial-tag-ou-qrcode-condominio.html" style="display: flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 700; color: #B85A1C; text-decoration: none;">Ler artigo<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12 H19 M13 6 L19 12 L13 18" stroke="#B85A1C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0);">: Facial, tag ou QR Code: qual usar em cada porta do condomínio?</span></a>
+</div>
+</div>
+</article></sc-if>
+<sc-if value="{{show.p7}}"><article data-postcat="ponto" style="display: flex; flex-direction: column; height: 100%; background: #FFFFFF; border-radius: 12px; overflow: hidden;">
+<a href="blog/blog-fim-da-escala-6x1-controle-de-ponto.html" tabindex="-1" aria-hidden="true" style="display: block; height: 220px; background: #FFFFFF; border-bottom: 1px solid #E4E6EE;"><img src="assets/img/c43734bdd26f6d3105d32be33a47806c.jpg" alt="" loading="lazy" style="width: 100%; height: 100%; object-fit: contain; padding: 20px; box-sizing: border-box; display: block;"></a>
+<div style="display: flex; flex-direction: column; gap: 12px; padding: 24px 26px 26px; flex-grow: 1;">
+<p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #B85A1C;">Controle de Ponto</p>
+<h2 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 800; font-stretch: 105%;"><a href="blog/blog-fim-da-escala-6x1-controle-de-ponto.html" style="color: #14153D; text-decoration: none;">Fim da escala 6x1: o que ajustar no relógio e no sistema de ponto</a></h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A4C6B;">Com a EC 141/2026, a jornada máxima cai para 42 horas em 15 ou 16/12/2026 e para 40 horas um ano depois. Veja o que ajustar no relógio e no sistema de ponto para não calcular hora extra e banco de horas errado.</p>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: auto; padding-top: 14px; border-top: 1px solid #E4E6EE;">
+<span style="font-size: 14px; color: #6A6C88;"><time datetime="2026-11-11">11 nov 2026</time> · 8 min de leitura</span>
+<a href="blog/blog-fim-da-escala-6x1-controle-de-ponto.html" style="display: flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 700; color: #B85A1C; text-decoration: none;">Ler artigo<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12 H19 M13 6 L19 12 L13 18" stroke="#B85A1C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0);">: Fim da escala 6x1: o que ajustar no relógio e no sistema de ponto</span></a>
+</div>
+</div>
+</article></sc-if>
+<sc-if value="{{show.p8}}"><article data-postcat="lgpd" style="display: flex; flex-direction: column; height: 100%; background: #FFFFFF; border-radius: 12px; overflow: hidden;">
+<a href="blog/blog-morador-pode-recusar-reconhecimento-facial.html" tabindex="-1" aria-hidden="true" style="display: block; height: 220px; background: #FFFFFF; border-bottom: 1px solid #E4E6EE;"><img src="assets/img/0beb19403765f8309d4a78118e03132d.jpg" alt="" loading="lazy" style="width: 100%; height: 100%; object-fit: contain; padding: 20px; box-sizing: border-box; display: block;"></a>
+<div style="display: flex; flex-direction: column; gap: 12px; padding: 24px 26px 26px; flex-grow: 1;">
+<p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #B85A1C;">Legislação e LGPD</p>
+<h2 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 800; font-stretch: 105%;"><a href="blog/blog-morador-pode-recusar-reconhecimento-facial.html" style="color: #14153D; text-decoration: none;">Morador pode recusar o reconhecimento facial no condomínio?</a></h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A4C6B;">O que a LGPD, uma sentença de 2026 e a ANPD dizem sobre biometria facial na portaria: quando o condomínio pode adotar, por que o morador pode recusar e qual alternativa de acesso oferecer.</p>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: auto; padding-top: 14px; border-top: 1px solid #E4E6EE;">
+<span style="font-size: 14px; color: #6A6C88;"><time datetime="2026-11-11">11 nov 2026</time> · 9 min de leitura</span>
+<a href="blog/blog-morador-pode-recusar-reconhecimento-facial.html" style="display: flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 700; color: #B85A1C; text-decoration: none;">Ler artigo<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12 H19 M13 6 L19 12 L13 18" stroke="#B85A1C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0);">: Morador pode recusar o reconhecimento facial no condomínio?</span></a>
+</div>
+</div>
+</article></sc-if>
+<sc-if value="{{show.p9}}"><article data-postcat="escolar" style="display: flex; flex-direction: column; height: 100%; background: #FFFFFF; border-radius: 12px; overflow: hidden;">
+<a href="blog/blog-reconhecimento-facial-escolas-lei.html" tabindex="-1" aria-hidden="true" style="display: block; height: 220px; background: #FFFFFF; border-bottom: 1px solid #E4E6EE;"><img src="assets/img/0e6953b25ca4cf6932053eddac0ce007.jpg" alt="" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: center 20%; display: block;"></a>
+<div style="display: flex; flex-direction: column; gap: 12px; padding: 24px 26px 26px; flex-grow: 1;">
+<p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #B85A1C;">Frequência Escolar</p>
+<h2 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 800; font-stretch: 105%;"><a href="blog/blog-reconhecimento-facial-escolas-lei.html" style="color: #14153D; text-decoration: none;">Reconhecimento facial em escolas: o que a lei permite em 2026</a></h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A4C6B;">A decisão da ANPD no Paraná, a lei de Salvador e o PL 1225/2026: o que já está decidido sobre reconhecimento facial em escolas e como usar a tecnologia na entrada e saída dos alunos sem expor a escola.</p>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: auto; padding-top: 14px; border-top: 1px solid #E4E6EE;">
+<span style="font-size: 14px; color: #6A6C88;"><time datetime="2026-11-11">11 nov 2026</time> · 10 min de leitura</span>
+<a href="blog/blog-reconhecimento-facial-escolas-lei.html" style="display: flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 700; color: #B85A1C; text-decoration: none;">Ler artigo<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12 H19 M13 6 L19 12 L13 18" stroke="#B85A1C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0);">: Reconhecimento facial em escolas: o que a lei permite em 2026</span></a>
+</div>
+</div>
+</article></sc-if>
+</div>
+</section>
+
+<!-- CTA WhatsApp -->
+<section style="display: flex; align-items: center; justify-content: space-between; gap: 64px; padding: 88px 80px; background: #EF843F;">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 760px;">
+<h2 style="margin: 0; font-size: 56px; line-height: 1.02; font-weight: 800; font-stretch: 120%; letter-spacing: -0.025em; color: #14153D;">Conte o que você precisa controlar.</h2>
+<p style="margin: 0; font-size: 20px; line-height: 1.5; color: #14153D;">Respondemos pelo WhatsApp em horário comercial, com uma indicação clara de solução e preço.</p>
+</div>
+<a href="https://wa.me/552122214155" style="display: flex; align-items: center; gap: 12px; height: 64px; padding: 0 32px; background: #14153D; color: #FFFFFF; text-decoration: none; font-size: 18px; font-weight: 700; border-radius: 6px; flex-shrink: 0;">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 20 L5.3 16.1 A8 8 0 1 1 8.2 18.8 Z" stroke="#EF843F" stroke-width="2" stroke-linejoin="round"></path><path d="M9.5 9.5 C9.5 12 12 14.5 14.5 14.5" stroke="#EF843F" stroke-width="2" stroke-linecap="round"></path></svg>
+Chamar no WhatsApp
+</a>
+</section>
+
+<!-- Rodapé -->
+<footer style="flex-grow: 1; display: flex; flex-direction: column; gap: 56px; padding: 80px 80px 48px; background: #14153D; color: #C9CADC;">
+<div style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 24px;">
+<div style="grid-column: span 5; display: flex; flex-direction: column; gap: 16px;">
+<img src="assets/img/e5a0efb2c6f8b90986d211801c485d0d.png" alt="InfoKings" style="height: 72px; width: auto; display: block; align-self: flex-start;">
+<p style="margin: 0; font-size: 15px; line-height: 1.6; max-width: 380px;">Sistemas de ponto e acesso para empresas, condomínios e escolas.</p>
+</div>
+<nav aria-label="Soluções" style="grid-column: span 3; display: flex; flex-direction: column; gap: 12px;">
+<span style="font-size: 15px; font-weight: 700; color: #FFFFFF;">Soluções</span>
+<a href="controle-de-acesso.html" style="color: #C9CADC; text-decoration: none; font-size: 15px;">Controle de Acesso</a>
+<a href="controle-de-ponto.html" style="color: #C9CADC; text-decoration: none; font-size: 15px;">Controle de Ponto</a>
+<a href="frequencia-escolar.html" style="color: #C9CADC; text-decoration: none; font-size: 15px;">Frequência Escolar</a>
+<a href="#" style="color: #C9CADC; text-decoration: none; font-size: 15px;">Controle de Refeitório</a>
+</nav>
+<div style="grid-column: span 4; display: flex; flex-direction: column; gap: 12px; font-size: 15px;">
+<span style="font-size: 15px; font-weight: 700; color: #FFFFFF;">Contato</span>
+<span>WhatsApp: (21) 2221-4155</span>
+<span>E-mail: contato@infokings.com.br</span>
+<span>Rua República do Líbano, 61, sala 703<br>Centro, Rio de Janeiro/RJ</span>
+</div>
+</div>
+<div style="display: flex; justify-content: space-between; padding-top: 24px; border-top: 1px solid #2E3066; font-size: 13px; color: #A9ABC8;">
+<span>Info Kings Sistemas de Ponto e Acesso LTDA · CNPJ 12.004.232/0001-05</span>
+<span>© 2026 Info Kings</span>
+</div>
+</footer>
+
+</div>
+<script src="assets/js/dc-runtime.js"></script>
+<script>
+class Component extends DCLogic {
+  renderVals() {
+    const cat = (this.state && this.state.cat) || 'todos';
+    const cats = ["todos", "ponto", "acesso", "escolar", "eventos", "lgpd"];
+    const postCats = ["acesso", "acesso", "eventos", "ponto", "ponto", "ponto", "acesso", "ponto", "lgpd", "escolar"];
+    const fon = {}, fpick = {}, fbg = {}, ffg = {}, fbd = {};
+    cats.forEach((k) => {
+      const sel = k === cat;
+      fon[k] = sel ? 'true' : 'false';
+      fpick[k] = () => this.setState({ cat: k });
+      fbg[k] = sel ? '#EF843F' : 'transparent';
+      ffg[k] = sel ? '#14153D' : '#FFFFFF';
+      fbd[k] = sel ? '#EF843F' : '#4A4C80';
+    });
+    const show = {};
+    postCats.forEach((c, i) => { show['p' + i] = cat === 'todos' || c === cat; });
+    return { fon, fpick, fbg, ffg, fbd, show };
+  }
+}
+DC.mount(Component);
+</script>
+</body>
+</html>
